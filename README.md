@@ -1,8 +1,10 @@
-﻿# Yandex Overlay
+# Yandex Overlay
 
 **Какая песня играет?** Посмотрите в угол экрана. Yandex Overlay показывает обложку, название трека, исполнителя и прогресс воспроизведения поверх окон Windows. Стрелками на карточке можно переключать треки, пока Яндекс Музыка свёрнута.
 
-*A customizable Windows overlay for Yandex Music with album art, playback progress and track controls. Built with C++, Dear ImGui and DirectX 11.*
+<img width="2095" height="1166" alt="Screenshot_2" src="https://github.com/user-attachments/assets/a0df9a92-ccf2-4ce1-9f8e-2164f8ad1fb5" />
+<img width="396" height="448" alt="Screenshot_1" src="https://github.com/user-attachments/assets/b5814469-491b-4deb-be07-1d085e54af73" />
+<img width="478" height="193" alt="Screenshot_3" src="https://github.com/user-attachments/assets/e75bcbde-24d1-42dc-bf57-a0b7c6930305" />
 
 ## Два режима показа
 
@@ -14,8 +16,6 @@
 Выберите одну из шести позиций вдоль верхнего или нижнего края экрана. Непрозрачность регулируется от 20 до 100%, длительность уведомления — от 1 до 30 секунд. Когда настройки закрыты, клики за пределами стрелок проходят в окно под оверлеем.
 
 ## Быстрый старт
-
-Скачайте [Yandex Overlay для Windows x64](https://github.com/ynki0/yandex-music-overlay/releases/latest/download/YandexOverlay-win-x64.zip) и распакуйте архив.
 
 1. Включите трек в настольном приложении Яндекс Музыки для Windows.
 2. Запустите `YandexOverlay.exe`. Если у вас только исходники, [соберите приложение](#сборка-из-исходников).
@@ -60,4 +60,3 @@ cmake --build build --config Release --parallel
 Нашли ошибку? Откройте Issue и укажите версии Windows и Яндекс Музыки, режим показа и шаги для воспроизведения проблемы.
 
 Это независимый проект, не связанный с Яндексом.
-
