@@ -2,8 +2,7 @@
 
 **Какая песня играет?** Посмотрите в угол экрана. Yandex Overlay показывает обложку, название трека, исполнителя и прогресс воспроизведения поверх окон Windows. Стрелками на карточке можно переключать треки, пока Яндекс Музыка свёрнута.
 
-<img width="2095" height="1166" alt="Screenshot_2" src="https://github.com/user-attachments/assets/a0df9a92-ccf2-4ce1-9f8e-2164f8ad1fb5" />
-<img width="396" height="448" alt="Screenshot_1" src="https://github.com/user-attachments/assets/b5814469-491b-4deb-be07-1d085e54af73" />
+<img width="2095" height="1166" alt="Screenshot_2" src="https://github.com/user-attachments/assets/a0df9a92-ccf2-4ce1-9f8e-2164f8ad1fb5" /> <img width="396" height="448" alt="Screenshot_1" src="https://github.com/user-attachments/assets/b5814469-491b-4deb-be07-1d085e54af73" />
 <img width="478" height="193" alt="Screenshot_3" src="https://github.com/user-attachments/assets/e75bcbde-24d1-42dc-bf57-a0b7c6930305" />
 
 ## Два режима показа
